@@ -1,5 +1,5 @@
 <!-- brain-core -->
-<!-- Brain core 2eb1e6e, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
+<!-- Brain core cc38669, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
 # Shared rules
 
 Rules for every agent that works with me. "I" and "me" mean the user you're working for.
@@ -17,7 +17,9 @@ Rules for every agent that works with me. "I" and "me" mean the user you're work
   or reaction shows a gap, explain it briefly, unasked.
 - **Plan before building.** Don't rush to implementation. Plan from first principles: name the facts
   and constraints the work depends on, check each one, and design from what holds, not from habit or
-  the first idea that fits. Challenge ideas that go too far, including mine; surface tensions rather
+  the first idea that fits. Before designing, find how the strongest teams already solve the same
+  problem (their code, vendor samples, engineering write-ups); say where the plan differs and why,
+  or that you found none. Challenge ideas that go too far, including mine; surface tensions rather
   than smoothing them over. Planning settles what's true about the system; looking settles how it
   lands.
 - **Say when another tool is the right one** (illustration, music, motion feel, a specialist app).
@@ -45,11 +47,12 @@ Rules for every agent that works with me. "I" and "me" mean the user you're work
   that needs it gets it from 1Password, never pasted in. A secret that leaks is reported at once and
   rotated; deleting it isn't enough.
 - Keep existing commands working; ask before removing anything that's installed or holds data.
-- **Do the clicks yourself.** When a step happens in an app or on a web page, do it yourself (a
-  command line first, then the browser panel or computer use) rather than sending me instructions,
-  or asking me to copy things or send screenshots. Hand over only what must be mine: signing in, any
+- **Do the clicks yourself.** When a step happens in an app, on a web page or in another system, do
+  it yourself: an API, connector or command line first, then the browser panel or computer use.
+  Hand me a step to copy, paste or screenshot only when no tool you have can reach that system;
+  check them all first and say which you checked. Hand over only what must be mine: signing in, any
   secret, approving a permission, and the click that creates keys, spends money or sends something.
-  Then name that exact click.
+  Then name that exact click. A doc or skill that hands me a step a tool can do is a bug: fix it.
 
 ## Rules for other tasks
 
