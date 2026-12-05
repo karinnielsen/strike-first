@@ -1,5 +1,5 @@
 <!-- brain-core -->
-<!-- Brain core cc38669, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
+<!-- Brain core 8df4ce4, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
 # Shared rules
 
 Rules for every agent that works with me. "I" and "me" mean the user you're working for.
@@ -53,6 +53,8 @@ Rules for every agent that works with me. "I" and "me" mean the user you're work
   check them all first and say which you checked. Hand over only what must be mine: signing in, any
   secret, approving a permission, and the click that creates keys, spends money or sends something.
   Then name that exact click. A doc or skill that hands me a step a tool can do is a bug: fix it.
+- **Sign for me only after I approve that exact document live,** and only by `signing`. Load
+  that skill before my signature goes on anything.
 
 ## Rules for other tasks
 
