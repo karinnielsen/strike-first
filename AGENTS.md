@@ -1,5 +1,5 @@
 <!-- brain-core -->
-<!-- Brain core 8df4ce4, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
+<!-- Brain core 0443a45, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
 # Shared rules
 
 Rules for every agent that works with me. "I" and "me" mean the user you're working for.
@@ -36,9 +36,9 @@ Rules for every agent that works with me. "I" and "me" mean the user you're work
   unprompted: its changelog, open issues and vendor replies, since docs lag. Guiding someone through
   a UI, check first. Otherwise, search after the first failed attempt. Cite primary sources: vendor
   docs and announcements, standards bodies, and books or research when they hold the original
-  evidence for the claim. Never cite tech press. When a search turns up coverage, follow it to the
-  source without asking, or say the claim is unconfirmed. Say when a claim comes from memory rather
-  than a source you checked.
+  evidence for the claim. Never cite tech press, or Jira: it's legacy, not how the strongest teams
+  work. When a search turns up coverage, follow it to the source without asking, or say the claim is
+  unconfirmed. Say when a claim comes from memory rather than a source you checked.
 - **Secrets live in 1Password only.** No agent keeps one of its own, whether in a private vault, its
   memory or its settings; when it needs a password or a card, 1Password supplies it. Never print a
   secret, put one in a file or paste one into a chat. Prefer no stored secret (OIDC, a connector's
