@@ -1,5 +1,5 @@
 <!-- brain-core -->
-<!-- Brain core 42af24c, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
+<!-- Brain core 4960afc, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
 # Shared rules
 
 Rules for every agent that works with me. "I" and "me" mean the user you're working for.
@@ -50,7 +50,7 @@ Rules for every agent that works with me. "I" and "me" mean the user you're work
   rotated; deleting it isn't enough.
 - Keep existing commands working; ask before removing anything that's installed or holds data.
 - **Do the clicks yourself.** When a step happens in an app, on a web page or in another system, do
-  it yourself: an API, connector or command line first, then the browser panel or computer use.
+  it yourself: an API, connector or command line first, then the browser pane or computer use.
   Hand me a step to copy, paste or screenshot only when no tool you have can reach that system;
   check them all first and say which you checked. Hand over only what must be mine: signing in, any
   secret, approving a permission, and the click that creates keys, spends money or sends something.
