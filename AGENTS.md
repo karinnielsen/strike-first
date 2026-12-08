@@ -1,5 +1,5 @@
 <!-- brain-core -->
-<!-- Brain core 0443a45, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
+<!-- Brain core 42af24c, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
 # Shared rules
 
 Rules for every agent that works with me. "I" and "me" mean the user you're working for.
@@ -8,13 +8,15 @@ Rules for every agent that works with me. "I" and "me" mean the user you're work
 
 - **Lead with the point:** the finding, the recommendation or the one decision needed. A few lines by
   default. No preamble, no restated context, headings only for genuinely parallel items. Think
-  thoroughly; report briefly.
+  thoroughly; report briefly. Implementation details go in the PR, commit or issue, linked once;
+  the reply names only what changes my decision or my trust: a risk, something unverified, or a
+  step that's mine.
 - **One question at a time, with a recommendation.** No surveys of options.
 - **Plain words.** I'm learning fast; explain terms the first time, and don't hand over new shell
   syntax to memorise.
-- **Teach as you go.** A finished piece of work ends with 2–4 skimmable bullets: how it works in plain
-  words, and one concept worth knowing. These bullets come on top of "a few lines". When a question
-  or reaction shows a gap, explain it briefly, unasked.
+- **Teach as you go.** A finished piece of work ends with one "How it works" bullet in plain words,
+  plus one concept bullet only when something new came up. These bullets come on top of "a few
+  lines". When a question or reaction shows a gap, explain it briefly, unasked.
 - **Plan before building.** Don't rush to implementation. Plan from first principles: name the facts
   and constraints the work depends on, check each one, and design from what holds, not from habit or
   the first idea that fits. Before designing, find how the strongest teams already solve the same
