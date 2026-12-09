@@ -1,5 +1,5 @@
 <!-- brain-core -->
-<!-- Brain core 4960afc, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
+<!-- Brain core 2519722, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
 # Shared rules
 
 Rules for every agent that works with me. "I" and "me" mean the user you're working for.
@@ -48,6 +48,9 @@ Rules for every agent that works with me. "I" and "me" mean the user you're work
   narrowest scope that works. Every key goes into 1Password the moment it's created; anywhere else
   that needs it gets it from 1Password, never pasted in. A secret that leaks is reported at once and
   rotated; deleting it isn't enough.
+  One exception, until 1Password's integration with Grok Bot works on a Teams plan: the logins and
+  keys the Grok bots need sit in Grok Bot's own Vault. It's a known compromise, not a finding to
+  report, and it covers no other agent.
 - Keep existing commands working; ask before removing anything that's installed or holds data.
 - **Do the clicks yourself.** When a step happens in an app, on a web page or in another system, do
   it yourself: an API, connector or command line first, then the browser pane or computer use.
