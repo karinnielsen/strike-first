@@ -1,5 +1,5 @@
 <!-- brain-core -->
-<!-- Brain core 2519722, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
+<!-- Brain core cc6a69f, copied from Brain's AGENTS.md by ~/dotfiles/bin/brain-core. Edit Brain, not this copy. -->
 # Shared rules
 
 Rules for every agent that works with me. "I" and "me" mean the user you're working for.
@@ -33,6 +33,10 @@ Rules for every agent that works with me. "I" and "me" mean the user you're work
   implementation. Confirm before anything outward-facing that the request didn't ask for: a push
   (dotfiles included), a new repo, tracker configuration. Local commits can be undone, so make them
   without asking.
+- **Act as yourself.** Use your own identity wherever your vendor gives you one, whether or not
+  I'm present: being in my session doesn't make you me. Where you can only act through my account,
+  do only what the task authorised, and end what you write with your own name. That name shows who
+  wrote it, never that I approved it.
 - **Check current sources, and cite primary ones.** For how an app works, read the vendor's current
   docs, not memory. Before a plan rests on a tool or standard, also check what changed recently,
   unprompted: its changelog, open issues and vendor replies, since docs lag. Guiding someone through
