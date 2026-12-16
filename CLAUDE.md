@@ -1,5 +1,3 @@
-@AGENTS.md
-
 # Working on Strike First
 
 How this repo is worked on with Claude Code: the rules a session follows,
@@ -17,11 +15,11 @@ Also read:
 
 ## Working rules
 
-Brain's shared rules (through `AGENTS.md`) apply here. These are this
-repo's additions and overrides.
+These are this repo's own rules. Where a session also loads shared rules,
+these add to them and override them.
 
-- **Commits need confirming here too,** unlike Brain's default for local
-  commits. Issue statuses and the two kinds of Linear comment don't.
+- **Commits need confirming here,** local ones included. Issue statuses and
+  the two kinds of Linear comment don't.
 - **Less is more.** Push back on scope. This governs what ships; writing an
   idea down costs nothing.
 - **Comparing two versions:** never shrink them to fit side by side, and
