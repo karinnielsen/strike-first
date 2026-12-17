@@ -48,5 +48,6 @@
       "Bash(ffmpeg *)",
       "Bash(ffprobe *)"
     ]
-  }
+  },
+  "disableSkillShellExecution": true
 }
